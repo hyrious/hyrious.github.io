@@ -5,12 +5,9 @@ configDependencies:
   '@pnpm/plugin-better-defaults': 0.3.0
   '@pnpm/plugin-trusted-deps': 0.3.0-2
 
-minimumReleaseAgeExclude:
-  - html-minifier-next@7.1.0
-
 overrides:
-  katex>commander: npm:noop-package@1.0.0
-  sass>@parcel/watcher: npm:noop-package@1.0.0
+  commander: '-'
+  '@parcel/watcher': '-'
 
 patchedDependencies:
   feed: patches/feed.patch

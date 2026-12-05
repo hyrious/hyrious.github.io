@@ -144,6 +144,7 @@ h4 {
   content: '`';
 }
 :is(h2, h3, h4, a[href^='/p/']) > code {
+  line-height: 1;
   background: var(--pre-color, rgba(0, 0, 0, 0.05));
 }
 
