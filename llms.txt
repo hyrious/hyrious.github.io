@@ -1,5 +1,5 @@
 ## hyrious.log
-> 最后更新于 2026-09-30
+> 最后更新于 2026-12-05
 
 ### 友链
 - [taroxd](https://taroxd.github.io)
@@ -9,6 +9,7 @@
 - [Synth Magic](https://synthesizer.moe)
 
 ### 瞎写
+- [理解 Sublime Syntax 工作原理](/p/sublime-syntax.md)
 - [什么时候不用 { __proto__: null }](/p/js-null-proto.md)
 - [匹配每行开头的正则](/p/regex-line-start.md)
 - [如何去除 IRB 启动时打印的 ▽](/p/suppress-irb-width-test.md)
