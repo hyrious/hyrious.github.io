@@ -36,7 +36,7 @@ function compileTemplates(base: string, raw: { [path: string]: string }) {
 }
 
 async function formatHTML(html: string): Promise<string> {
-  const minifier = await import('html-minifier-next')
+  const minifier = await import('html-minifier')
   return await minifier.minify(html, {
     collapseWhitespace: true,
     caseSensitive: true,
