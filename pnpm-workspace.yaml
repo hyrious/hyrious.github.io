@@ -6,8 +6,8 @@ configDependencies:
   '@pnpm/plugin-trusted-deps': 0.3.0-2
 
 overrides:
-  css-what: ^8.1.0
-  commander: '-'
+  'commander': '-'
+  'html-minifier>svgo': '-'
   '@parcel/watcher': '-'
 
 patchedDependencies:
